@@ -1,0 +1,32 @@
+﻿Sum of Age,City,Education,EverBenched,Sum of ExperienceInCurrentDomain,Gender,Sum of JoiningYear,Sum of LeaveOrNot,Sum of PaymentTier
+16188,Bangalore,Bachelors,No,1582,Female,1093960,138,1540
+37686,Bangalore,Bachelors,No,3729,Male,2574905,285,3712
+1393,Bangalore,Bachelors,Yes,149,Female,96736,19,138
+5411,Bangalore,Bachelors,Yes,502,Male,368778,51,535
+1519,Bangalore,Masters,No,157,Female,98758,34,132
+1887,Bangalore,Masters,No,201,Male,129009,43,167
+144,Bangalore,Masters,Yes,14,Female,10079,4,11
+177,Bangalore,Masters,Yes,18,Male,12105,6,15
+406,Bangalore,PHD,No,35,Female,28217,3,38
+1125,Bangalore,PHD,No,129,Male,76560,12,107
+9201,New Delhi,Bachelors,No,927,Female,638791,75,835
+5135,New Delhi,Bachelors,No,508,Male,354745,12,468
+1153,New Delhi,Bachelors,Yes,134,Female,82620,9,119
+93,New Delhi,Bachelors,Yes,10,Male,6048,1,9
+5881,New Delhi,Masters,No,556,Female,401186,87,476
+7684,New Delhi,Masters,No,753,Male,532138,119,684
+490,New Delhi,Masters,Yes,44,Female,34283,12,42
+1043,New Delhi,Masters,Yes,110,Male,74593,25,89
+1270,New Delhi,PHD,No,129,Female,86658,11,115
+1652,New Delhi,PHD,No,158,Male,114856,14,161
+91,New Delhi,PHD,Yes,9,Female,6041,1,8
+12534,Pune,Bachelors,No,1209,Female,860376,399,945
+13704,Pune,Bachelors,No,1377,Male,940854,62,1317
+1715,Pune,Bachelors,Yes,167,Female,118872,58,129
+1739,Pune,Bachelors,Yes,187,Male,118910,20,167
+2750,Pune,Masters,No,269,Female,191493,26,197
+3505,Pune,Masters,No,348,Male,241890,59,296
+157,Pune,Masters,Yes,16,Female,12090,5,16
+334,Pune,Masters,Yes,32,Male,22175,6,27
+263,Pune,PHD,No,20,Female,18135,3,17
+437,Pune,PHD,No,41,Male,30227,1,43
